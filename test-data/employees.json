@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "name": "Иван Петров",
+        "department": "Разработка",
+        "position": "Senior Developer",
+        "salary": 150000,
+        "hire_date": "2020-03-15",
+        "age": 32,
+        "performance_rating": 4.5
+    },
+    {
+        "id": 2,
+        "name": "Мария Иванова",
+        "department": "Маркетинг",
+        "position": "Marketing Manager",
+        "salary": 120000,
+        "hire_date": "2019-06-20",
+        "age": 28,
+        "performance_rating": 4.2
+    },
+    {
+        "id": 3,
+        "name": "Алексей Сидоров",
+        "department": "Разработка",
+        "position": "Junior Developer",
+        "salary": 70000,
+        "hire_date": "2022-01-10",
+        "age": 24,
+        "performance_rating": 3.8
+    },
+    {
+        "id": 4,
+        "name": "Елена Козлова",
+        "department": "HR",
+        "position": "HR Director",
+        "salary": 130000,
+        "hire_date": "2018-11-05",
+        "age": 35,
+        "performance_rating": 4.6
+    },
+    {
+        "id": 5,
+        "name": "Дмитрий Новиков",
+        "department": "Продажи",
+        "position": "Sales Manager",
+        "salary": 110000,
+        "hire_date": "2021-04-12",
+        "age": 30,
+        "performance_rating": 4.0
+    },
+    {
+        "id": 6,
+        "name": "Ольга Морозова",
+        "department": "Разработка",
+        "position": "Middle Developer",
+        "salary": 100000,
+        "hire_date": "2020-09-01",
+        "age": 27,
+        "performance_rating": 4.3
+    },
+    {
+        "id": 7,
+        "name": "Сергей Волков",
+        "department": "Продажи",
+        "position": "Sales Representative",
+        "salary": 65000,
+        "hire_date": "2023-02-15",
+        "age": 26,
+        "performance_rating": 3.5
+    },
+    {
+        "id": 8,
+        "name": "Анна Соколова",
+        "department": "Маркетинг",
+        "position": "Content Manager",
+        "salary": 80000,
+        "hire_date": "2021-07-20",
+        "age": 25,
+        "performance_rating": 4.1
+    },
+    {
+        "id": 9,
+        "name": "Павел Лебедев",
+        "department": "HR",
+        "position": "HR Manager",
+        "salary": 90000,
+        "hire_date": "2020-05-10",
+        "age": 29,
+        "performance_rating": 3.9
+    },
+    {
+        "id": 10,
+        "name": "Наталья Егорова",
+        "department": "Разработка",
+        "position": "QA Engineer",
+        "salary": 85000,
+        "hire_date": "2021-11-30",
+        "age": 31,
+        "performance_rating": 4.4
+    }
+]
